@@ -18,7 +18,7 @@
 <br>
 
 <div align="left">
-  <img src="./hacking-cat.gif" width="300" alt="Hacking cat" />
+  <img src="./hacking-cat.gif" width="210" alt="Hacking cat" />
 </div>
 
 <br>
