@@ -17,8 +17,8 @@
 
 <br>
 
-<div align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUyajJxanp1bHoxMHg2a3JlbGZkOHI3a2FqMmtsY3I5Znp5NGZqcHlncCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JqmupuTVZYaQX5s094/source.gif" width="210" alt="Coding monkey" />
+<div align="left">
+  <img src="./hacking-cat.gif" width="300" alt="Hacking cat" />
 </div>
 
 <br>
@@ -27,8 +27,4 @@
   <img src="https://komarev.com/ghpvc/?username=tanmoyPaul12&label=Profile%20views&color=blue&style=flat" />
 </p>
 
-
-\<div align="left">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=tanmoyPaul12&label=Profile%20views&color=blue&style=flat](https://komarev.com/ghpvc/?username=tanmoyPaul12\&label=Profile%20views\&color=blue\&style=flat)" />
-\</div>
 
